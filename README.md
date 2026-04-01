@@ -38,3 +38,6 @@ quiere ser capaz de generar informes sobre los tratamientos más frecuentes, los
 médicos con mayor número de pacientes atendidos, y las citas más comunes. 
 Estos informes ayudarán a la clínica a mejorar sus servicios y a tomar decisiones 
 informadas sobre la gestión de sus recursos médicos.
+
+Solución:
+![Modelo Entidad - Relación](assets/Salud-y-Vida.jpg)
