@@ -39,5 +39,8 @@ médicos con mayor número de pacientes atendidos, y las citas más comunes.
 Estos informes ayudarán a la clínica a mejorar sus servicios y a tomar decisiones 
 informadas sobre la gestión de sus recursos médicos.
 
-Solución:
+Solución Modelo Entidad Relación:
 ![Modelo Entidad - Relación](assets/Salud-y-Vida.jpg)
+
+Solución Modelo Relacional:
+![alt text](image.png)
