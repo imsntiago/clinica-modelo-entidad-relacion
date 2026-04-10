@@ -43,4 +43,4 @@ Solución Modelo Entidad Relación:
 ![Modelo Entidad - Relación](assets/Salud-y-Vida.jpg)
 
 Solución Modelo Relacional:
-![alt text](image.png)
+![Modelo-Relacional](assets/Salud_y_Vida_MR.jpg)
